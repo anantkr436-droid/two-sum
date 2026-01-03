@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Legal Document Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Smart Legal Document Analyzer</h1>
+    <p class="subtitle">Minor Project – Frontend NLP System</p>
+
+    <textarea id="inputText" placeholder="Paste legal document text here..."></textarea>
+    <button onclick="analyzeDocument()">Analyze Document</button>
+
+    <div id="output" class="hidden">
+
+        <div class="cards">
+            <div class="card">
+                <h3>📊 Document Stats</h3>
+                <p id="stats"></p>
+            </div>
+
+            <div class="card">
+                <h3>⚖️ IPC Sections</h3>
+                <div id="ipc"></div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Auto Summary</h3>
+            <p id="summary"></p>
+        </div>
+
+        <div class="card">
+            <h3>🔑 Important Keywords</h3>
+            <div id="keywords"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
